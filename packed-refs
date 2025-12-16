@@ -1,0 +1,18 @@
+# pack-refs with: peeled fully-peeled sorted 
+cbf09e4c256f961df2a03eb8718bde0c49de24e9 refs/remotes/origin/dependabot/npm_and_yarn/braces-3.0.3
+74e132a4ab54a88b92305683b58a88200985b94a refs/remotes/origin/dependabot/npm_and_yarn/micromatch-4.0.8
+8b2dba401fc126c193067a5a440437890769f2fa refs/remotes/origin/dependabot/npm_and_yarn/next-14.2.10
+7d8241868065f7155e6708b902beb39c3df145c1 refs/remotes/origin/develop
+6b158e1221a2ff11ff5f872409a35f0576c9643f refs/remotes/origin/main
+4de038aaf0ff3606954f72d418f4ccc1868d7764 refs/tags/hacktoberfest
+^657472387165af895a18ce1e9e57560adb213d85
+3ecd31b142abd4c16a0bde9609881b86ca5fcc8f refs/tags/v0.1.0
+^639571aca924440beb979babf789ab4c419b4ca3
+66f787e6763715d9e264ed009e688f1a2ee4e179 refs/tags/v0.1.1
+^a0516c81648e54c64a1ec9f85cce4e3ff4d55321
+eb7f1633e3a735a4e971cfe0167723a272bfd273 refs/tags/v1.0.0
+^78083192fdc5b0410dc84a032de9f1ec5188fd72
+122904b5d52a55aa9130cdd7b316b2bfab4a54ce refs/tags/v1.0.1
+^657472387165af895a18ce1e9e57560adb213d85
+a46385bcd33603a912d5d1bb627c461359cfef35 refs/tags/v1.0.2
+^92039ca83e4f317ec3557f5520e2df224ca48375
